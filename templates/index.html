@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BlackyTech Event</title>
+    <style>
+        /* Import SF Pro Display */
+        @font-face {
+            font-family: 'SF Pro Display';
+            src: local('SF Pro Display'), local('San Francisco'), sans-serif;
+            font-weight: 400;
+            font-style: normal;
+        }
+
+        /* Reset default styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #121212;
+            color: #E0E0E0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        /* Icon animation */
+        .icon {
+            width: 80px;
+            height: 80px;
+            margin-bottom: 20px;
+            fill: #BBBBBB;
+            animation: rotateIcon 5s linear infinite;
+        }
+
+        @keyframes rotateIcon {
+            0% { transform: rotate(0deg); }
+            50% { transform: rotate(180deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        h1 {
+            font-size: 3em;
+            margin-bottom: 40px;
+            color: #FFFFFF;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.6);
+            opacity: 0;
+            animation: fadeIn 1.5s forwards;
+        }
+
+        a {
+            text-decoration: none;
+            color: #BBBBBB;
+            padding: 15px 30px;
+            border: 2px solid #BBBBBB;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            font-size: 1.2em;
+            opacity: 0;
+            animation: fadeIn 1.5s forwards 0.5s;
+        }
+
+        a:hover {
+            background-color: #BBBBBB;
+            color: #121212;
+            transform: scale(1.05);
+        }
+
+        @keyframes fadeIn {
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Unique SVG Icon -->
+<svg class="icon" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="32" cy="32" r="30" stroke="#BBBBBB" stroke-width="4" fill="none"/>
+    <path d="M32 10 L42 32 L32 54 L22 32 Z" fill="#BBBBBB"/>
+</svg>
+
+<h1>BlackyTech</h1>
+
+<a href="/register">Register for Event</a>
+
+</body>
+</html>
